@@ -1,0 +1,35 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.idea/
+.vscode/
+*.log
+dist/
+build/
+*.egg-info/
+coverage
+html/
+.tox/
+.pytest_cache/
+.ipynb_checkpoints/
+*.sqlite3
+*.db
+*.sqlite
+*.bak
+*.swps
+*.tmp
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Ignore system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+# Ignore macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+# Ignore Linux files
+*~
